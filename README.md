@@ -32,7 +32,7 @@ All links are relative, so the site works both at the GitHub Pages preview addre
 - **Text:** edit the HTML file directly. Header and footer are repeated on every page, so change them in all `.html` files (use find-and-replace in your editor).
 - **Phone / WhatsApp number:** search for `917027391838` and `70273 91838` across all files (also in `assets/js/main.js`).
 - **Emails:** search for `info@srijanresearch.com` and `srijanrs01@gmail.com`.
-- **Placeholders:** search for `[PLACEHOLDER` to find things only you can fill in — none left — all policy details are filled in.
+- **Placeholders:** none left — all policy details are filled in. Reviews live in `REVIEWS` in content.py; services in `SERVICES`.
 - **Turnaround estimator:** the typical ranges (in working days) are the `data-min` / `data-max` attributes on the `<option>` tags of `#est-type` in `index.html`. Size and level multipliers are the `data-mult` attributes.
 - **Service "Book Now" buttons** open WhatsApp with a prefilled message naming that service.
 

@@ -676,3 +676,34 @@ mark { background: var(--saffron-soft); color: inherit; padding: 0 2px; border-r
   .site-header, .fab-stack, .mobile-bar, .toc-rail, .cta-band { display: none !important; }
   body { padding: 0; }
 }
+
+/* ---------- Reviews ---------- */
+.review-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.review-card { margin: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+.r-top { display: flex; align-items: center; gap: 10px; }
+.stars { display: inline-flex; gap: 3px; }
+.star { position: relative; display: inline-block; width: 20px; height: 20px; }
+.star svg { width: 20px; height: 20px; display: block; }
+.star .s-bg svg { fill: none; stroke: #D9D2C5; }
+.star .s-fg { position: absolute; inset: 0; overflow: hidden; width: 0; }
+.star .s-fg svg { fill: var(--saffron); stroke: var(--saffron); }
+.star.full .s-fg { width: 100%; }
+.star.half .s-fg { width: 50%; }
+.r-score { font-size: .85rem; font-weight: 600; color: var(--muted); }
+.review-card blockquote { margin: 0; position: relative; flex: 1; }
+.review-card blockquote svg { width: 26px; height: 26px; color: var(--saffron); opacity: .7; margin-bottom: 6px; }
+.review-card blockquote p { margin: 0; font-family: "Source Serif 4", Georgia, serif; font-size: 1.12rem; line-height: 1.6; color: var(--text); }
+.review-card figcaption { display: flex; align-items: center; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line); }
+.review-card figcaption strong { display: block; color: var(--navy); }
+.r-avatar { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: #fff; font-weight: 600; font-family: Sora, sans-serif; flex: none; }
+.r-role { display: block; font-size: .88rem; color: var(--muted); }
+.review-note { margin-top: 28px; display: flex; align-items: center; gap: 18px; padding: 22px 26px; border-radius: var(--radius); background: var(--cream); border: 1px solid var(--line); }
+.review-note h3 { margin: 0 0 4px; font-size: 1.1rem; }
+.review-note p { margin: 0; color: var(--muted); }
+.review-note > div { flex: 1; }
+.review-note .w-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--white); color: var(--navy); border: 1px solid var(--line); flex: none; }
+.review-note .w-icon svg { width: 22px; height: 22px; }
+@media (max-width: 760px) {
+  .review-grid { grid-template-columns: 1fr; }
+  .review-note { flex-direction: column; align-items: flex-start; }
+}
