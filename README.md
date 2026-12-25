@@ -62,3 +62,9 @@ All links are relative, so the site works both at the GitHub Pages preview addre
 ## Disclaimer
 
 Srijan Research Support provides research guidance, editing and writing assistance. Clients remain the authors of their work and are responsible for following their institution's and publisher's policies.
+
+## SEO
+
+- Every service has its own page (`<slug>.html`) with a unique title, description, keywords, Service and Breadcrumb schema.
+- Page titles, descriptions and keywords live in `seo.py` in the build folder (`PAGE_SEO`, `SERVICE_ABOUT`, `SERVICE_KW`).
+- `sitemap.xml` lists every page. Submit it in Google Search Console after verifying the domain.

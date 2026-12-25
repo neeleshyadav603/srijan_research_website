@@ -808,3 +808,34 @@ mark { background: var(--saffron-soft); color: inherit; padding: 0 2px; border-r
   .marquee { -webkit-mask-image: none; mask-image: none; }
   .js .ms-card { transform: rotate(-1.2deg); }
 }
+
+/* ---------- SEO: service pages & content block ---------- */
+.svc-title-link { color: inherit; text-decoration: none; }
+.svc-title-link:hover { color: var(--saffron-deep); text-decoration: underline; text-underline-offset: 3px; }
+.page-hero .kicker { display: block; color: var(--saffron-deep); margin-bottom: 8px; }
+.svc-detail { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.svc-main h2 { font-size: clamp(1.3rem, 2vw, 1.6rem); margin: 30px 0 12px; }
+.svc-main h2:first-child { margin-top: 0; }
+.svc-main > p { color: var(--grey); font-size: 1.02rem; line-height: 1.75; }
+.svc-main .ticks li { font-size: 1rem; }
+.svc-main .process { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.svc-aside { position: sticky; top: 96px; }
+.aside-card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; gap: 14px; }
+.aside-card h3 { margin: 4px 0 0; font-size: 1.15rem; }
+.aside-card > p { color: var(--grey); margin: 0; }
+.aside-card .btn { justify-content: center; }
+.seo-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.seo-block h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); margin-bottom: 14px; }
+.seo-block p { color: var(--grey); line-height: 1.75; margin-bottom: 12px; }
+.seo-links { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+.seo-links h3 { font-size: 1rem; margin-bottom: 10px; }
+.seo-links ul { list-style: none; display: grid; gap: 4px; }
+.seo-links a { display: flex; align-items: center; gap: 8px; padding: 7px 0; color: var(--navy); font-weight: 500; font-size: .94rem; text-decoration: none; border-bottom: 1px dashed var(--line); }
+.seo-links li:last-child a { border-bottom: 0; }
+.seo-links a svg { width: 15px; height: 15px; color: var(--saffron-deep); flex: none; transition: transform .2s ease; }
+.seo-links a:hover { color: var(--saffron-deep); }
+.seo-links a:hover svg { transform: translateX(3px); }
+@media (max-width: 980px) {
+  .svc-detail, .seo-grid { grid-template-columns: 1fr; }
+  .svc-aside { position: static; }
+}
