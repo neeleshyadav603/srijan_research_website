@@ -119,18 +119,25 @@
     var groups = $$("[data-group]", finder);
     var countEl = $("[data-count]", finder);
     var emptyEl = $("[data-empty]", finder);
+    var moreBtn = $("[data-more]", finder);
+    var limit = parseInt(finder.getAttribute("data-limit") || "0", 10);
+    var expanded = !limit;
     var current = "all";
 
     function apply() {
       var q = (input && input.value || "").trim().toLowerCase();
-      var shown = 0;
+      var shown = 0, matched = 0;
+      var capped = !expanded && current === "all" && !q;
       cards.forEach(function (c) {
         var okCat = current === "all" || c.getAttribute("data-cat") === current;
         var okText = !q || (c.getAttribute("data-text") || "").indexOf(q) !== -1;
         var ok = okCat && okText;
+        if (ok) matched++;
+        if (ok && capped && matched > limit) ok = false;
         c.hidden = !ok;
         if (ok) { shown++; c.classList.add("is-visible"); }
       });
+      if (moreBtn) moreBtn.hidden = !(capped && matched > limit);
       groups.forEach(function (g) { g.hidden = !$$("[data-cat]", g).some(function (c) { return !c.hidden; }); });
       if (countEl) countEl.textContent = shown === cards.length ? "Showing all " + shown + " services" : "Showing " + shown + " of " + cards.length + " services";
       if (emptyEl) emptyEl.hidden = shown !== 0;
@@ -143,8 +150,93 @@
       });
     });
     if (input) input.addEventListener("input", apply);
+    if (moreBtn) moreBtn.addEventListener("click", function () {
+      var firstHidden = cards.filter(function (c) { return c.hidden; })[0];
+      expanded = true; apply();
+      if (firstHidden) { var a = firstHidden.querySelector("a, button"); if (a) a.focus({ preventScroll: true }); }
+    });
+    finder._setFilter = function (key) {
+      var chip = chips.filter(function (c) { return c.getAttribute("data-filter") === key; })[0];
+      if (chip) chip.click();
+    };
     apply();
   });
+
+  /* ---------------- "See services" links jump to a filtered finder ---------------- */
+  $$("[data-goto-filter]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      var finder = $("#services [data-finder]");
+      if (finder && finder._setFilter) finder._setFilter(a.getAttribute("data-goto-filter"));
+    });
+  });
+
+  /* ---------------- Count-up numbers ---------------- */
+  var counters = $$("[data-countup]");
+  if (counters.length && "IntersectionObserver" in window && !reduceMotion) {
+    var co = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target, end = parseInt(el.getAttribute("data-countup"), 10), t0 = null;
+        co.unobserve(el);
+        function step(ts) {
+          if (!t0) t0 = ts;
+          var p = Math.min(1, (ts - t0) / 1200);
+          el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        el.textContent = "0"; requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (el) { co.observe(el); });
+  }
+
+  /* ---------------- Reviews carousel ---------------- */
+  $$("[data-carousel]").forEach(function (car) {
+    var slides = $$("[data-slide]", car), dots = $$("[data-dot]", car);
+    var prev = $("[data-prev]", car), nextB = $("[data-next]", car);
+    var idx = 0, timer = null;
+    function show(n) {
+      idx = (n + slides.length) % slides.length;
+      slides.forEach(function (s, k) { var on = k === idx; s.classList.toggle("is-active", on); if (on) s.removeAttribute("aria-hidden"); else s.setAttribute("aria-hidden", "true"); });
+      dots.forEach(function (d, k) { d.classList.toggle("is-active", k === idx); d.setAttribute("aria-current", k === idx ? "true" : "false"); });
+    }
+    function play() { if (reduceMotion || slides.length < 2) return; stop(); timer = setInterval(function () { show(idx + 1); }, 6000); }
+    function stop() { if (timer) clearInterval(timer); timer = null; }
+    if (prev) prev.addEventListener("click", function () { show(idx - 1); play(); });
+    if (nextB) nextB.addEventListener("click", function () { show(idx + 1); play(); });
+    dots.forEach(function (d) { d.addEventListener("click", function () { show(parseInt(d.getAttribute("data-dot"), 10)); play(); }); });
+    car.addEventListener("mouseenter", stop); car.addEventListener("mouseleave", play);
+    car.addEventListener("focusin", stop); car.addEventListener("focusout", play);
+    var sx = null;
+    car.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    car.addEventListener("touchend", function (e) { if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) { show(idx + (dx < 0 ? 1 : -1)); play(); } sx = null; });
+    show(0); play();
+  });
+
+  /* ---------------- Hero card tilt (desktop, fine pointer) ---------------- */
+  var hero = $(".hero"), msCard = $(".ms-card");
+  if (hero && msCard && !reduceMotion && window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 981px)").matches) {
+    hero.addEventListener("mousemove", function (e) {
+      var r = msCard.getBoundingClientRect();
+      var x = (e.clientX - (r.left + r.width / 2)) / window.innerWidth, y = (e.clientY - (r.top + r.height / 2)) / window.innerHeight;
+      msCard.style.setProperty("--ry", (x * 10).toFixed(2) + "deg");
+      msCard.style.setProperty("--rx", (-y * 8).toFixed(2) + "deg");
+    });
+    hero.addEventListener("mouseleave", function () { msCard.style.setProperty("--rx", "0deg"); msCard.style.setProperty("--ry", "0deg"); });
+  }
+
+  /* ---------------- Scroll progress ---------------- */
+  var prog = $(".scroll-progress span");
+  if (prog) {
+    var ticking = false;
+    function setProg() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      prog.style.transform = "scaleX(" + (h > 0 ? Math.min(1, window.scrollY / h) : 0) + ")";
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(setProg); } }, { passive: true });
+    setProg();
+  }
 
   /* ---------------- Generic tabs (journey, indexing, subjects) ---------------- */
   $$("[data-tabs]").forEach(function (wrap) {
