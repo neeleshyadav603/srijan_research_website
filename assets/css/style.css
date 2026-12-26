@@ -847,3 +847,11 @@ mark { background: var(--saffron-soft); color: inherit; padding: 0 2px; border-r
 .glance dt { font-weight: 700; color: var(--navy); }
 .glance dd { margin: 0; color: var(--grey); }
 @media (max-width: 640px) { .glance-row { grid-template-columns: 1fr; gap: 4px; } }
+
+/* ---------- SEO: popular & related searches ---------- */
+.searches { margin-top: 22px; }
+.searches h3, .related-searches h3 { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--saffron-deep); margin-bottom: 10px; }
+.search-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.search-chips a, .search-chips span { display: inline-block; padding: 7px 14px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); color: var(--navy); font-size: .86rem; font-weight: 500; text-decoration: none; transition: background-color .2s ease, border-color .2s ease; }
+.search-chips a:hover { background: var(--saffron-soft); border-color: #E3C48D; }
+.related-searches { margin-top: 30px; }
