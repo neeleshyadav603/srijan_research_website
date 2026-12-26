@@ -1,0 +1,80 @@
+# Srijan Research Support
+
+> Srijan Research Support is an online, multidisciplinary research support company in India for PhD scholars, Masters students and faculty. It helps with PhD topic selection, synopsis and research proposals, thesis and research paper writing assistance, data analysis and Q1–Q3 journal publication support (Scopus, SCI/SCIE, Web of Science). Free consultation on WhatsApp +91 70273 91838.
+
+## Key facts
+- Name: Srijan Research Support (also called Srijan). "Srijan" (सृजन) means creation in Hindi.
+- What it is: an online, multidisciplinary research support company founded in 2026 in India.
+- Main focus: PhD scholars — topic selection and research gap, synopsis and research proposal, thesis writing assistance, research paper writing support and Q1–Q3 journal publication support (Scopus, SCI/SCIE, Web of Science).
+- Also helps: Masters students, faculty and researchers; data analysis (SPSS, R, Python, AMOS, SmartPLS), editing and proofreading, plagiarism and AI checks, patents and grant proposals.
+- Subjects: computer science and AI, engineering, data science, management and commerce, humanities, social sciences, life sciences, physical sciences, law and education.
+- Where: works online with clients across India and worldwide.
+- Availability: 24×7. Free first consultation on WhatsApp.
+- Pricing: no fixed price list; a written quote after discussing the project. Payments in milestones (25% before work starts, 25% after implementation, 50% on delivery) by UPI or bank transfer.
+- Revisions: minor revisions free at any time; major changes are quoted separately.
+- Publication: journals decide acceptance through peer review; Srijan does not promise guaranteed acceptance.
+- Contact: WhatsApp/phone +91 70273 91838; email info@srijanresearch.com or srijanrs01@gmail.com; website https://srijanresearch.com; Instagram @srijanresearch; LinkedIn https://www.linkedin.com/company/srijanresearchsupport/
+
+## Core services (PhD focus)
+- [Research Paper Writing Support](https://srijanresearch.com/research-paper-writing-support.html): Our research paper writing support helps PhD scholars and faculty turn experiments, data and ideas into clear, well-structured manuscripts. Subject experts guide the structure, sharpen the argument, prepare figures and references in your target journal's style, and check the paper before submission.
+- [Thesis Writing Assistance](https://srijanresearch.com/thesis-writing-assistance.html): PhD thesis writing assistance from synopsis to final submission. We help you plan chapters, organise the literature, present your methodology and results clearly, and format the thesis to your university's guidelines, with regular check-ins so the work stays on schedule.
+- [Dissertation Writing Assistance](https://srijanresearch.com/dissertation-writing-assistance.html): Dissertation writing assistance for Masters students in MBA, M.Tech, MA, M.Sc and other programmes. We help with the proposal, literature review, methodology, analysis and write-up, following your university format and referencing style.
+- [Review Paper Writing Support](https://srijanresearch.com/review-paper-writing-support.html): Review paper writing support for systematic reviews, literature reviews and bibliometric studies. We help you define the scope, search and screen databases such as Scopus and Web of Science, synthesise the findings and write a review that journals want to publish.
+- [Q1 / Q2 / Q3 Journal Publication Support](https://srijanresearch.com/journal-publication-support.html): Q1, Q2 and Q3 journal publication support for Scopus, SCI/SCIE and Web of Science indexed journals. We shortlist suitable journals, check for predatory publishers, format the manuscript, guide submission and support you through peer review and revisions.
+- [Synopsis & Research Proposal Assistance](https://srijanresearch.com/synopsis-research-proposal-assistance.html): Synopsis and research proposal writing assistance for PhD admission, registration and committee approval. We help you frame the problem, objectives, hypotheses, methodology and timeline so your synopsis is clear, feasible and ready for review.
+- [Topic Selection & Research Gap Identification](https://srijanresearch.com/topic-selection-research-gap.html): PhD topic selection and research gap identification backed by recent literature. We shortlist original, feasible topics in your area, map what has already been done, and show the gap your research will fill — the strongest possible start to a PhD.
+- [Literature Review Support](https://srijanresearch.com/literature-review-support.html): Literature review support for theses, dissertations and research papers. We help you find the right sources, organise them by theme, and write a critical, well-cited review that leads naturally to your research gap and objectives.
+
+## Other services
+
+### Analysis & Research Design
+- [Research Methodology Guidance](https://srijanresearch.com/research-methodology-guidance.html): The right design, sample and instruments — explained so you can defend them.
+- [Statistical & Data Analysis Support](https://srijanresearch.com/statistical-data-analysis.html): Accurate analysis in SPSS, R, Python, AMOS, SmartPLS and Excel.
+
+### Editing & Quality
+- [Manuscript Editing & Proofreading](https://srijanresearch.com/manuscript-editing-proofreading.html): Polished, error-free academic English that reviewers enjoy reading.
+- [Plagiarism Check & Citation Correction](https://srijanresearch.com/plagiarism-check-citation-correction.html): Submit with confidence — similarity checked, citations corrected.
+- [AI & Plagiarism Check and Similarity Reduction Support](https://srijanresearch.com/ai-plagiarism-check-reduction.html): Know your similarity and AI-content scores before you submit — and how to bring them down the right way.
+
+### Publication Support
+- [Journal Selection & Formatting Support](https://srijanresearch.com/journal-selection-formatting.html): The right journal, the right template, zero desk-rejection surprises.
+- [Reviewer Response & Revision Support](https://srijanresearch.com/reviewer-response-revision-support.html): Turn reviewer comments into a stronger, well-argued revision.
+- [Conference Paper & Book Chapter Support](https://srijanresearch.com/conference-paper-book-chapter-support.html): IEEE, Springer and Scopus-indexed conferences and edited books.
+
+### Training & Preparation
+- [PhD Viva & Presentation Preparation](https://srijanresearch.com/phd-viva-presentation-preparation.html): Walk into your viva prepared, confident and clear.
+- [Research Workshops & Training](https://srijanresearch.com/research-workshops-training.html): Hands-on research workshops for colleges, departments and research groups.
+
+### Student Projects & Reports
+- [Final Year Project Development Support](https://srijanresearch.com/final-year-project-development.html): Working final-year projects for B.Tech, BCA, MCA, M.Tech, MBA and more.
+- [Project Report Writing Assistance](https://srijanresearch.com/project-report-writing.html): Complete, well-formatted project reports in your college's format.
+- [Internship & Training Report Assistance](https://srijanresearch.com/internship-training-report.html): Clear, structured reports for internships and industrial training.
+- [Seminar Report & Presentation Support](https://srijanresearch.com/seminar-report-presentation.html): Seminar topics, reports and slides that you can present with confidence.
+- [Research Project Development](https://srijanresearch.com/research-project-development.html): End-to-end research projects for PG students, scholars and faculty.
+
+### Coding, ML & Implementation
+- [Python, ML & Deep Learning Implementation](https://srijanresearch.com/python-ml-implementation.html): Research code that runs: models, experiments and results for your paper or thesis.
+- [Quantum Computing & QML Implementation](https://srijanresearch.com/quantum-computing-qml.html): Quantum circuits and quantum machine learning for research projects.
+- [MATLAB & Simulation Support](https://srijanresearch.com/matlab-simulation-support.html): Simulations and models for engineering and science research.
+
+### Patents, Grants & Academic Growth
+- [Patent Search & Drafting Support](https://srijanresearch.com/patent-search-drafting.html): Turn your idea or research into a well-drafted patent application.
+- [Patent Filing Support](https://srijanresearch.com/patent-filing-support.html): Step-by-step help filing with the Indian Patent Office.
+- [Design & Copyright Registration Support](https://srijanresearch.com/design-copyright-registration.html): Protect your software, content and designs.
+- [Research Grant & Funding Proposal Support](https://srijanresearch.com/research-grant-proposal.html): Strong proposals for research funding and seed grants.
+- [Book Writing & ISBN Publication Support](https://srijanresearch.com/book-writing-isbn-publication.html): Textbooks, edited books and research books — from manuscript to ISBN.
+- [Academic Profile & Research Visibility](https://srijanresearch.com/academic-profile-visibility.html): Make your research easy to find and cite.
+- [SOP, Academic CV & PhD Application Support](https://srijanresearch.com/sop-cv-phd-application.html): Applications that stand out for PhD, fellowships and faculty roles.
+
+## Key pages
+- [Home](https://srijanresearch.com/): overview of PhD research support
+- [All services](https://srijanresearch.com/services.html): 33 services with filters
+- [Journal publication](https://srijanresearch.com/publication.html): Q1–Q4 indexing explained and publication process
+- [About](https://srijanresearch.com/about.html): mission, values and how Srijan works
+- [Client reviews](https://srijanresearch.com/reviews.html)
+- [FAQ](https://srijanresearch.com/faq.html): 25 answered questions
+- [Contact](https://srijanresearch.com/contact.html): WhatsApp, email and inquiry form
+- [Terms](https://srijanresearch.com/terms.html), [Refund policy](https://srijanresearch.com/refund-policy.html), [Privacy](https://srijanresearch.com/privacy-policy.html), [Disclaimer](https://srijanresearch.com/disclaimer.html)
+
+## Optional
+- [Full text for AI assistants](https://srijanresearch.com/llms-full.txt)

@@ -1,0 +1,303 @@
+# Srijan Research Support
+
+> Srijan Research Support is an online, multidisciplinary research support company in India for PhD scholars, Masters students and faculty. It helps with PhD topic selection, synopsis and research proposals, thesis and research paper writing assistance, data analysis and Q1–Q3 journal publication support (Scopus, SCI/SCIE, Web of Science). Free consultation on WhatsApp +91 70273 91838.
+
+## Key facts
+- Name: Srijan Research Support (also called Srijan). "Srijan" (सृजन) means creation in Hindi.
+- What it is: an online, multidisciplinary research support company founded in 2026 in India.
+- Main focus: PhD scholars — topic selection and research gap, synopsis and research proposal, thesis writing assistance, research paper writing support and Q1–Q3 journal publication support (Scopus, SCI/SCIE, Web of Science).
+- Also helps: Masters students, faculty and researchers; data analysis (SPSS, R, Python, AMOS, SmartPLS), editing and proofreading, plagiarism and AI checks, patents and grant proposals.
+- Subjects: computer science and AI, engineering, data science, management and commerce, humanities, social sciences, life sciences, physical sciences, law and education.
+- Where: works online with clients across India and worldwide.
+- Availability: 24×7. Free first consultation on WhatsApp.
+- Pricing: no fixed price list; a written quote after discussing the project. Payments in milestones (25% before work starts, 25% after implementation, 50% on delivery) by UPI or bank transfer.
+- Revisions: minor revisions free at any time; major changes are quoted separately.
+- Publication: journals decide acceptance through peer review; Srijan does not promise guaranteed acceptance.
+- Contact: WhatsApp/phone +91 70273 91838; email info@srijanresearch.com or srijanrs01@gmail.com; website https://srijanresearch.com; Instagram @srijanresearch; LinkedIn https://www.linkedin.com/company/srijanresearchsupport/
+
+## Services
+
+### Research Paper Writing Support
+URL: https://srijanresearch.com/research-paper-writing-support.html
+Our research paper writing support helps PhD scholars and faculty turn experiments, data and ideas into clear, well-structured manuscripts. Subject experts guide the structure, sharpen the argument, prepare figures and references in your target journal's style, and check the paper before submission.
+Includes: IMRaD structure planned around your findings; Section-wise drafting support: abstract, introduction, discussion; Figures, tables and references in your target journal's style; Language polish and a pre-submission quality check.
+You receive: Structured manuscript files, tracked edits and a submission checklist.
+
+### Thesis Writing Assistance
+URL: https://srijanresearch.com/thesis-writing-assistance.html
+PhD thesis writing assistance from synopsis to final submission. We help you plan chapters, organise the literature, present your methodology and results clearly, and format the thesis to your university's guidelines, with regular check-ins so the work stays on schedule.
+Includes: Chapter plan aligned to your university's format; Support for introduction, literature review, methodology, results & discussion; Flow, consistency and referencing (APA, MLA, IEEE, Harvard); Formatting, similarity check and a submission-ready file.
+You receive: Chapter-wise files with comments, a formatted thesis and a similarity report.
+
+### Dissertation Writing Assistance
+URL: https://srijanresearch.com/dissertation-writing-assistance.html
+Dissertation writing assistance for Masters students in MBA, M.Tech, MA, M.Sc and other programmes. We help with the proposal, literature review, methodology, analysis and write-up, following your university format and referencing style.
+Includes: Proposal, aims and research questions sharpened; Literature, method and analysis chapters structured; Clear academic writing that meets your marking rubric; Referencing, formatting and final proofreading.
+You receive: A structured, well-referenced dissertation draft with review notes.
+
+### Review Paper Writing Support
+URL: https://srijanresearch.com/review-paper-writing-support.html
+Review paper writing support for systematic reviews, literature reviews and bibliometric studies. We help you define the scope, search and screen databases such as Scopus and Web of Science, synthesise the findings and write a review that journals want to publish.
+Includes: Search strings and database plan (Scopus, Web of Science, PubMed, IEEE); PRISMA flow diagram and screening workflow; Synthesis tables, themes and research-gap mapping; Bibliometric visuals (VOSviewer, Biblioshiny) on request.
+You receive: Search log, PRISMA diagram, synthesis matrix and a structured review manuscript.
+
+### Q1 / Q2 / Q3 Journal Publication Support
+URL: https://srijanresearch.com/journal-publication-support.html
+Q1, Q2 and Q3 journal publication support for Scopus, SCI/SCIE and Web of Science indexed journals. We shortlist suitable journals, check for predatory publishers, format the manuscript, guide submission and support you through peer review and revisions.
+Includes: Journal shortlist by scope, quartile, timelines and charges; Manuscript aligned to the journal's author guidelines; Cover letter, submission and portal handling support; Peer-review and revision support until the final decision.
+You receive: Journal shortlist report, formatted manuscript and submission pack. Final acceptance is always the journal's decision.
+
+### Synopsis & Research Proposal Assistance
+URL: https://srijanresearch.com/synopsis-research-proposal-assistance.html
+Synopsis and research proposal writing assistance for PhD admission, registration and committee approval. We help you frame the problem, objectives, hypotheses, methodology and timeline so your synopsis is clear, feasible and ready for review.
+Includes: Problem statement, objectives and hypotheses; Methodology, work plan and timeline; Preliminary literature and references; RDC/DRC presentation preparation.
+You receive: Proposal document and presentation slides.
+
+### Topic Selection & Research Gap Identification
+URL: https://srijanresearch.com/topic-selection-research-gap.html
+PhD topic selection and research gap identification backed by recent literature. We shortlist original, feasible topics in your area, map what has already been done, and show the gap your research will fill — the strongest possible start to a PhD.
+Includes: 3–5 researchable topic options in your area; Gap analysis from recent high-quality literature; Feasibility check: data, time and resources; Working title, objectives and research questions.
+You receive: Topic note with gap evidence and a short reading list.
+
+### Literature Review Support
+URL: https://srijanresearch.com/literature-review-support.html
+Literature review support for theses, dissertations and research papers. We help you find the right sources, organise them by theme, and write a critical, well-cited review that leads naturally to your research gap and objectives.
+Includes: Search strategy and database selection; Reference library set up in Zotero or Mendeley; Thematic synthesis matrix and critical analysis; Writing support with accurate citations.
+You receive: Annotated reference library, synthesis matrix and a structured review chapter.
+
+### Research Methodology Guidance
+URL: https://srijanresearch.com/research-methodology-guidance.html
+Research methodology guidance for qualitative, quantitative and mixed-methods studies. We help you choose the design, sampling, instruments and analysis plan, and explain each choice so you can defend it before your supervisor and viva panel.
+Includes: Qualitative, quantitative or mixed-methods design; Sampling plan and sample-size calculation; Questionnaire / instrument design and validation; Ethics, data collection and analysis plan.
+You receive: Methodology chapter support, instruments and an analysis plan.
+
+### Statistical & Data Analysis Support
+URL: https://srijanresearch.com/statistical-data-analysis.html
+Statistical and data analysis support for theses and research papers using SPSS, R, Python, AMOS, SmartPLS and Excel. From data cleaning and descriptive statistics to regression, SEM and hypothesis testing, you get accurate results with clear tables and interpretation.
+Includes: Data cleaning, coding and descriptive statistics; t-tests, ANOVA, regression, factor analysis, SEM; Machine learning and AI models for CS/engineering research; APA-style tables, graphs and plain-language interpretation.
+You receive: Output files, tables, graphs and an interpretation note you can present.
+
+### Manuscript Editing & Proofreading
+URL: https://srijanresearch.com/manuscript-editing-proofreading.html
+Academic manuscript editing and proofreading for theses, dissertations and journal papers. We correct grammar, improve clarity and flow, check consistency and references, and polish your English so reviewers can focus on your research.
+Includes: Grammar, spelling, punctuation and clarity; Academic tone, flow and consistency of terms; Tracked changes with comments for every edit; US or UK English, as your journal prefers.
+You receive: Tracked and clean versions of your document.
+
+### Plagiarism Check & Citation Correction
+URL: https://srijanresearch.com/plagiarism-check-citation-correction.html
+Plagiarism check and citation correction for theses and research papers. We run a similarity check, mark the matching passages, and help you fix them through proper quoting, paraphrasing and referencing in APA, MLA, IEEE, Harvard or your required style.
+Includes: Similarity report on your document; Section-wise guidance on flagged text; Proper paraphrasing and citation fixes; Reference list checked for accuracy and style.
+You receive: Similarity report and a corrected, well-cited document.
+
+### Journal Selection & Formatting Support
+URL: https://srijanresearch.com/journal-selection-formatting.html
+Journal selection and manuscript formatting support. We match your paper to suitable indexed journals by scope, impact and timelines, screen out predatory journals, and format the manuscript, cover letter and references to the journal's author guidelines.
+Includes: Scope-matched journal shortlist; Predatory and hijacked journal screening; Formatting to the journal template (Word or LaTeX); Reference style conversion and figure preparation.
+You receive: Shortlist report and a journal-formatted manuscript.
+
+### Reviewer Response & Revision Support
+URL: https://srijanresearch.com/reviewer-response-revision-support.html
+Reviewer response and revision support for journal manuscripts. We help you understand each reviewer comment, plan the revisions, and write a clear, point-by-point response letter that improves your chances of acceptance.
+Includes: Comment-by-comment revision plan; Revision support inside your manuscript; Professional point-by-point response letter; Resubmission support.
+You receive: Revised manuscript (tracked) and a response-to-reviewers letter.
+
+### Conference Paper & Book Chapter Support
+URL: https://srijanresearch.com/conference-paper-book-chapter-support.html
+Conference paper and book chapter writing support for IEEE, Springer and other Scopus-indexed proceedings and edited books. We help you prepare a focused manuscript in the required template and meet the submission deadline.
+Includes: Abstract and full-paper development support; IEEE, Springer and Elsevier templates; Camera-ready formatting and copyright forms; Presentation slides for your session.
+You receive: Camera-ready paper and presentation deck.
+
+### PhD Viva & Presentation Preparation
+URL: https://srijanresearch.com/phd-viva-presentation-preparation.html
+PhD viva and presentation preparation. We help you build a clear presentation of your thesis, anticipate likely examiner questions, and practise answers in mock viva sessions so you walk in prepared and confident.
+Includes: Viva presentation structure and slide design; Mock viva with likely questions; Synopsis, RAC and pre-submission presentations; Pointers on answering tough questions.
+You receive: Viva deck, question bank and mock-session feedback.
+
+### Research Workshops & Training
+URL: https://srijanresearch.com/research-workshops-training.html
+Research workshops and training for universities, colleges and research groups on research methodology, academic writing, data analysis tools and publication strategy — hands-on sessions led by experienced researchers.
+Includes: Research and scientific writing; AI tools for research and productivity; Data analysis with SPSS, R and Python; Publication ethics and journal selection — online or on campus.
+You receive: Live workshop sessions and practice material.
+
+### Final Year Project Development Support
+URL: https://srijanresearch.com/final-year-project-development.html
+Final year project development support for B.Tech, BCA, MCA, M.Tech and MBA students. We help with project selection, development in software, web, ML/AI or IoT, documentation and a code walkthrough so you can present and explain your project with confidence.
+Includes: Project idea and title selection matched to your branch; Software, web, app, ML/AI, IoT and data projects; Source code, database and a working demo; Code walkthrough so you can explain it in your viva.
+You receive: Working project, source code, setup guide and a demo walkthrough.
+
+### Project Report Writing Assistance
+URL: https://srijanresearch.com/project-report-writing.html
+Project report writing assistance for UG and PG students. We help you prepare a complete, well-formatted report — abstract, literature survey, system design and diagrams, results and conclusion — following your college or university format.
+Includes: Abstract, introduction, objectives and literature survey; System design, diagrams (DFD, UML, ER) and methodology; Results, screenshots, conclusion and future scope; University format, references and similarity check.
+You receive: Formatted project report (Word/PDF) with diagrams and references.
+
+### Internship & Training Report Assistance
+URL: https://srijanresearch.com/internship-training-report.html
+Internship and industrial training report assistance. We help you organise your work, learning outcomes and technical details into a clear report with diagrams and screenshots, formatted to your college guidelines.
+Includes: Company profile and work done, written up clearly; Weekly log and learning outcomes; Technical sections with diagrams and screenshots; Formatted as per your college guidelines.
+You receive: Internship or training report ready for submission.
+
+### Seminar Report & Presentation Support
+URL: https://srijanresearch.com/seminar-report-presentation.html
+Seminar report and presentation support: topic ideas, a well-referenced seminar report and a clean, professional PPT with speaker notes, so you can present with confidence.
+Includes: Trending seminar topic suggestions; Seminar report with references; Clean, professional PPT design; Speaker notes and likely questions.
+You receive: Seminar report, presentation deck and speaker notes.
+
+### Research Project Development
+URL: https://srijanresearch.com/research-project-development.html
+End-to-end research project development for postgraduate students, PhD scholars and faculty: problem definition, experiments, prototypes, datasets and implementation, with documentation ready to turn into a paper or patent.
+Includes: Problem statement, objectives and project plan; Experiments, prototypes, datasets and implementation; Results, analysis and documentation; Ready to convert into a paper or patent.
+You receive: Project files, results, documentation and a summary report.
+
+### Python, ML & Deep Learning Implementation
+URL: https://srijanresearch.com/python-ml-implementation.html
+Python, machine learning and deep learning implementation for research papers and theses. We build and tune models for classification, NLP and computer vision, compare them with baselines, and deliver clean, reproducible code with result tables and graphs.
+Includes: Machine learning, deep learning, NLP and computer vision models; Data cleaning, feature engineering and model tuning; Comparison with baselines, metrics, tables and graphs; Clean, commented code in Jupyter, Colab or Kaggle.
+You receive: Source code, trained models, result tables and graphs, plus an explanation.
+
+### Quantum Computing & QML Implementation
+URL: https://srijanresearch.com/quantum-computing-qml.html
+Quantum computing and quantum machine learning (QML) implementation for research projects using Qiskit and PennyLane: quantum circuits, hybrid quantum-classical models and benchmarking on simulators, with results explained clearly.
+Includes: Qiskit and PennyLane implementations; Hybrid quantum-classical ML models; Simulator experiments and benchmarking; Results explained in plain language.
+You receive: Code notebooks, results and a short technical write-up.
+
+### MATLAB & Simulation Support
+URL: https://srijanresearch.com/matlab-simulation-support.html
+MATLAB and Simulink simulation support for engineering and science research: signal and image processing, control systems and network simulations, with graphs and results ready for your paper or thesis.
+Includes: MATLAB and Simulink models; Signal, image and control system simulations; Network and IoT simulation studies; Graphs and results ready for your paper.
+You receive: Simulation files, output graphs and a results summary.
+
+### Patent Search & Drafting Support
+URL: https://srijanresearch.com/patent-search-drafting.html
+Patent search and drafting support for faculty, researchers and startups in India. We run a prior-art and novelty search and help draft the provisional or complete specification, claims, abstract and drawings for your invention.
+Includes: Prior-art and novelty search; Provisional and complete specification drafting; Claims, abstract and technical drawings; Utility patents for faculty, students and startups.
+You receive: Search report, draft specification, claims and drawings.
+
+### Patent Filing Support
+URL: https://srijanresearch.com/patent-filing-support.html
+Patent filing support with the Indian Patent Office: application forms, online filing guidance, early publication and examination requests, and help with replies to the First Examination Report (FER). Official government fees are paid separately.
+Includes: Filing forms prepared and checked; Online filing guidance; Early publication and examination requests; Help with examination report (FER) replies.
+You receive: Filing-ready documents and guidance until publication. Official government fees are paid separately.
+
+### Design & Copyright Registration Support
+URL: https://srijanresearch.com/design-copyright-registration.html
+Design and copyright registration support in India for software, books, artistic works and product designs. We prepare the documents and forms and guide you through filing. Official fees are paid separately.
+Includes: Copyright for software, books and other works; Design registration support; Documents and forms prepared; Filing guidance from start to finish.
+You receive: Prepared application documents and filing guidance. Official fees are paid separately.
+
+### Research Grant & Funding Proposal Support
+URL: https://srijanresearch.com/research-grant-proposal.html
+Research grant and funding proposal support for ANRF (formerly SERB), DST, ICSSR, AICTE and university seed-grant schemes. We help you write strong objectives, methodology, work plan, budget and impact sections that follow each scheme's guidelines.
+Includes: Proposals for ANRF (SERB), DST, ICSSR, AICTE and university schemes; Objectives, methodology, work plan and budget; Expected outcomes and impact sections; Formatted to the scheme's guidelines.
+You receive: Complete proposal draft with budget and timeline.
+
+### Book Writing & ISBN Publication Support
+URL: https://srijanresearch.com/book-writing-isbn-publication.html
+Book writing and ISBN publication support for textbooks, edited volumes and research books: outline and chapter planning, writing assistance, editing, typesetting, cover design and ISBN publication.
+Includes: Book outline and chapter planning; Writing assistance, editing and formatting; Cover design and typesetting; ISBN publication support.
+You receive: Print-ready manuscript and publication support.
+
+### Academic Profile & Research Visibility
+URL: https://srijanresearch.com/academic-profile-visibility.html
+Academic profile and research visibility support: ORCID, Google Scholar, ResearchGate and Scopus author profile setup and corrections, so your publications are easy to find, correctly linked and cited.
+Includes: ORCID, Google Scholar and ResearchGate setup; Scopus author profile corrections; Publication list cleanup and linking; Academic CV that highlights your research.
+You receive: Updated profiles and a polished academic CV.
+
+### SOP, Academic CV & PhD Application Support
+URL: https://srijanresearch.com/sop-cv-phd-application.html
+SOP, academic CV and PhD application support for PhD admissions, fellowships and faculty roles: statement of purpose, research statement, research proposal and interview preparation.
+Includes: Statement of purpose and research statement; Academic CV and cover letter; Research proposal for PhD applications; Interview preparation.
+You receive: Polished SOP, CV and application documents.
+
+### AI & Plagiarism Check and Similarity Reduction Support
+URL: https://srijanresearch.com/ai-plagiarism-check-reduction.html
+AI and plagiarism check support for theses and research papers. We run similarity and AI-content checks, highlight the flagged sections, and guide you on reducing the score the right way — by rewriting in your own words and citing sources properly — then recheck your revision.
+Includes: Similarity check and AI-content check on your document; Flagged sections highlighted in a clear report; Guidance on reducing the score by rewriting in your own words and citing properly; Recheck after you revise.
+You receive: Similarity and AI-content reports with section-wise guidance.
+
+## Frequently asked questions
+
+### What kind of research support do you offer?
+End-to-end academic and research support: topic selection, synopsis and proposals, literature reviews, methodology, statistical analysis, thesis, dissertation and research paper writing assistance, editing, plagiarism checks, journal publication, reviewer responses and viva preparation. We also offer coding, patent and grant support — see the full list on the Services page.
+
+### Which subjects and levels do you support?
+We are a multidisciplinary team with experts in multiple fields. Most of our work is with PhD scholars, along with Masters students and faculty, across computer science and AI, engineering, sciences, life sciences and pharmacy, management, law, humanities and social sciences.
+
+### Do you help with patents and research grants?
+Yes. We offer prior-art search, patent drafting and filing support with the Indian Patent Office, design and copyright registration, and research grant proposals for schemes such as ANRF (SERB), DST, ICSSR and AICTE. Official government fees are paid separately.
+
+### Do you work with students outside India?
+Yes. We support scholars in India and abroad, and adapt to your university's or journal's format and referencing style.
+
+### Can you help with only one part, like analysis or editing?
+Absolutely. You can take a single service — for example only statistical analysis or only editing — or combine several.
+
+### How do I get started?
+Message us on WhatsApp at +91 70273 91838, email info@srijanresearch.com, or use the inquiry form. We'll set up a free consultation.
+
+### What do I need to share in the first consultation?
+Your topic or draft, your stage (proposal, data, writing, publication), university or journal guidelines, and your deadline. Data files can be shared later.
+
+### Will I be in touch with the expert during the work?
+Yes. You get milestone updates and can ask questions throughout, usually on WhatsApp or email.
+
+### How long does a project take?
+It depends on scope. Editing can take a few days; a full thesis takes weeks. Use the turnaround estimator for a typical range — the exact timeline is confirmed after the consultation.
+
+### Can you handle urgent deadlines?
+Often, yes. Tell us your deadline up front; priority timelines depend on scope and expert availability.
+
+### What if my deadline changes?
+Let us know as soon as possible and we'll re-plan the milestones with you.
+
+### How much does it cost?
+Pricing depends on the service, length, subject and deadline. We don't list fixed prices — every project is different. Tell us what you need and you get a clear written quote after a free discussion.
+
+### How do I pay?
+Payments are made in three parts: 25% before work starts, 25% after the implementation stage, and the remaining 50% on complete delivery. You can pay by UPI or bank transfer (NEFT, RTGS or IMPS).
+
+### Is there a refund policy?
+Yes — see our Refund Policy page for how cancellations and refunds work.
+
+### Is my work kept confidential?
+Yes. Your files, data and personal details are used only for your project and are never shared or reused. We can sign an NDA on request.
+
+### Will you publish or reuse my work?
+Never. Your work is yours and is not shared, resold or used as a sample without your written permission.
+
+### Who owns the final work?
+You do. You remain the author of your work. Our services are provided as research guidance, editing and writing assistance, and you are responsible for following your institution's and publisher's policies.
+
+### Are revisions included?
+Minor revisions are free at any time — corrections, rewording, formatting and small edits. Major revisions, such as a change of research direction, method or a large new section, are quoted separately.
+
+### What if my supervisor asks for changes?
+Share the comments with us — supervisor feedback within the original scope is covered under revision support.
+
+### Do you check for plagiarism?
+Yes. Work is checked for similarity before delivery, and we help fix citations and flagged passages.
+
+### Do you guarantee publication in a Q1 journal?
+No honest service can — acceptance is always the journal editor's and reviewers' decision. We maximise your chances with the right journal choice, strong presentation and solid revision support.
+
+### Which journals do you target?
+Scopus, SCI/SCIE and Web of Science indexed journals across Q1–Q4, chosen to match your scope, timeline and budget.
+
+### How do you avoid predatory journals?
+We verify indexing on official sources (Scopus Sources, Web of Science Master Journal List), check the publisher, editorial board and fees, and screen for hijacked journals.
+
+### Can you help after rejection?
+Yes. We review the decision and reviewer comments, strengthen the manuscript and help you choose the next journal.
+
+### Do you support conference papers?
+Yes — IEEE, Springer and other indexed conferences, including camera-ready formatting and presentation slides.
+
+## Key pages
+- [Home](https://srijanresearch.com/): overview of PhD research support
+- [All services](https://srijanresearch.com/services.html): 33 services with filters
+- [Journal publication](https://srijanresearch.com/publication.html): Q1–Q4 indexing explained and publication process
+- [About](https://srijanresearch.com/about.html): mission, values and how Srijan works
+- [Client reviews](https://srijanresearch.com/reviews.html)
+- [FAQ](https://srijanresearch.com/faq.html): 25 answered questions
+- [Contact](https://srijanresearch.com/contact.html): WhatsApp, email and inquiry form
+- [Terms](https://srijanresearch.com/terms.html), [Refund policy](https://srijanresearch.com/refund-policy.html), [Privacy](https://srijanresearch.com/privacy-policy.html), [Disclaimer](https://srijanresearch.com/disclaimer.html)

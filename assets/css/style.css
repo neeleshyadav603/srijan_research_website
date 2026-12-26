@@ -839,3 +839,11 @@ mark { background: var(--saffron-soft); color: inherit; padding: 0 2px; border-r
   .svc-detail, .seo-grid { grid-template-columns: 1fr; }
   .svc-aside { position: static; }
 }
+
+/* ---------- About: at a glance ---------- */
+.glance { margin-top: 22px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.glance-row { display: grid; grid-template-columns: 220px 1fr; gap: 20px; padding: 16px 24px; border-bottom: 1px solid var(--line); }
+.glance-row:last-child { border-bottom: 0; }
+.glance dt { font-weight: 700; color: var(--navy); }
+.glance dd { margin: 0; color: var(--grey); }
+@media (max-width: 640px) { .glance-row { grid-template-columns: 1fr; gap: 4px; } }
