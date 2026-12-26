@@ -14,6 +14,15 @@ TODAY = "2026-12-26"
 POSTS = blog.load_posts()
 
 
+def asset_v(rel):
+    """Short content hash so browsers fetch the new file after every change (cache busting)."""
+    import hashlib
+    try:
+        return hashlib.md5(open(os.path.join(OUT, rel), "rb").read()).hexdigest()[:8]
+    except OSError:
+        return "1"
+
+
 # ---------------------------------------------------------------- helpers
 def icon(name, cls=""):
     c = f' class="{cls}"' if cls else ""
@@ -117,7 +126,7 @@ def head(title, desc, path, extra="", keywords=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&family=Tiro+Devanagari+Hindi&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v={asset_v("assets/css/style.css")}">
 <script>document.documentElement.classList.add("js");</script>
 <script type="application/ld+json">{jsonld()}</script>{extra}
 </head>
@@ -199,7 +208,7 @@ def footer():
   <a class="btn btn-ghost" href="tel:{PHONE_RAW}">{icon("phone")} Call</a>
   <a class="btn btn-wa" href="{WA_GREETING}" target="_blank" rel="noopener">{icon("chat")} WhatsApp</a>
 </div>
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v={asset_v("assets/js/main.js")}" defer></script>
 </body>
 </html>
 """
