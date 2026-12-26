@@ -855,3 +855,49 @@ mark { background: var(--saffron-soft); color: inherit; padding: 0 2px; border-r
 .search-chips a, .search-chips span { display: inline-block; padding: 7px 14px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); color: var(--navy); font-size: .86rem; font-weight: 500; text-decoration: none; transition: background-color .2s ease, border-color .2s ease; }
 .search-chips a:hover { background: var(--saffron-soft); border-color: #E3C48D; }
 .related-searches { margin-top: 30px; }
+
+/* ---------- Blog ---------- */
+.post-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.post-card { display: flex; flex-direction: column; gap: 10px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); transition: box-shadow .2s ease, transform .2s ease; }
+.section-white .post-card { background: var(--paper); }
+.post-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+.post-cat { align-self: flex-start; font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--saffron-deep); background: var(--saffron-soft); border-radius: 999px; padding: 4px 10px; }
+.post-card h3 { font-family: var(--serif); font-size: 1.28rem; line-height: 1.3; margin: 0; }
+.post-card h3 a { color: var(--navy); text-decoration: none; }
+.post-card h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.post-card p { color: var(--grey); margin: 0; flex: 1; }
+.post-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; }
+.blog-count { color: var(--muted); font-size: .9rem; margin: 0 0 18px; }
+.more-title { font-family: var(--serif); color: var(--navy); margin: 0 0 20px; }
+.post-meta { color: var(--muted); font-size: .92rem; margin-top: 14px; }
+.post-wrap { max-width: 780px; }
+.prose { font-size: 1.06rem; line-height: 1.75; color: var(--text); }
+.prose h2 { font-family: var(--serif); color: var(--navy); font-size: 1.6rem; line-height: 1.3; margin: 2.1em 0 .6em; scroll-margin-top: calc(var(--header-h) + 16px); }
+.prose h3 { color: var(--navy); font-size: 1.15rem; margin: 1.6em 0 .4em; }
+.prose p, .prose ul, .prose ol { margin: 0 0 1.05em; }
+.prose ul, .prose ol { padding-left: 1.4em; }
+.prose li { margin-bottom: .4em; }
+.prose a:not(.btn) { color: var(--navy); text-decoration: underline; text-decoration-color: var(--saffron); text-underline-offset: 3px; }
+.prose strong { color: var(--navy-deep); }
+.prose table { width: 100%; border-collapse: collapse; margin: 0 0 1.2em; font-size: .95rem; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.prose th { background: var(--cream); color: var(--navy); }
+.prose blockquote { margin: 0 0 1.2em; padding: 12px 18px; border-left: 4px solid var(--saffron); background: var(--cream); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+.post-toc { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin-bottom: 1.6em; }
+.post-toc h2 { font-family: var(--sans); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--saffron-deep); margin: 0 0 8px; }
+.post-toc ol { margin: 0; padding-left: 1.2em; font-size: .97rem; line-height: 1.6; }
+.post-toc a { text-decoration: none; }
+.post-toc a:hover { text-decoration: underline; }
+.post-cta { margin-top: 2.4em; background: var(--navy); color: #E8EAF3; border-radius: var(--radius); padding: 26px 28px; }
+.post-cta h2 { color: var(--white); margin: 0 0 .4em; font-size: 1.4rem; }
+.post-cta p { color: #D9DCEA; }
+.post-cta a:not(.btn) { color: var(--white); text-decoration-color: var(--saffron); }
+.post-cta .btn-ghost { color: var(--white); border-color: rgba(255,255,255,.45); }
+.post-cta .hero-actions { margin-top: 14px; margin-bottom: 0; }
+.post-cta p:last-of-type { margin-bottom: 0; }
+.prose .btn { text-decoration: none; }
+.related-guides { margin-top: 28px; }
+.related-guides h3 { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--saffron-deep); margin-bottom: 10px; }
+.related-guides a { color: var(--navy); }
+@media (max-width: 980px) { .post-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .post-grid { grid-template-columns: 1fr; } .prose { font-size: 1rem; } .post-cta { padding: 22px 20px; } }
