@@ -326,6 +326,7 @@ Yes. We review the decision and reviewer comments, strengthen the manuscript and
 Yes — IEEE, Springer and other indexed conferences, including camera-ready formatting and presentation slides.
 
 ## Research guides
+- [How to Find a Research Gap: Practical Methods for PhD Scholars](https://srijanresearch.com/blog-how-to-find-research-gap.html): A practical guide for PhD scholars on finding a real research gap: the main types of gaps, where to look, free tools, Shodhganga checks and writing the gap.
 - [Predatory and Hijacked Journals: How to Spot Them Before You Submit](https://srijanresearch.com/blog-predatory-hijacked-journals-how-to-spot.html): Learn the warning signs of predatory and hijacked (clone) journals, and the free checks every PhD scholar should run before submitting a research paper.
 - [How to Choose the Right Scopus Journal for Your Research Paper](https://srijanresearch.com/blog-how-to-choose-scopus-journal.html): A step-by-step guide for PhD scholars on shortlisting a Scopus-indexed journal, checking its real indexing status, reading quartiles and avoiding a wrong fit.
 
@@ -335,7 +336,7 @@ Yes — IEEE, Springer and other indexed conferences, including camera-ready for
 - [Journal publication](https://srijanresearch.com/publication.html): Q1–Q4 indexing explained and publication process
 - [About](https://srijanresearch.com/about.html): mission, values and how Srijan works
 - [Client reviews](https://srijanresearch.com/reviews.html)
-- [Research & PhD guides (blog)](https://srijanresearch.com/blog.html): 2 free guides
+- [Research & PhD guides (blog)](https://srijanresearch.com/blog.html): 3 free guides
 - [FAQ](https://srijanresearch.com/faq.html): 25 answered questions
 - [Contact](https://srijanresearch.com/contact.html): WhatsApp, email and inquiry form
 - [Terms](https://srijanresearch.com/terms.html), [Refund policy](https://srijanresearch.com/refund-policy.html), [Privacy](https://srijanresearch.com/privacy-policy.html), [Disclaimer](https://srijanresearch.com/disclaimer.html)
