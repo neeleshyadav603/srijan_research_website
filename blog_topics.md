@@ -9,9 +9,9 @@ Add new topics at the end when fewer than 10 remain (PhD-scholar search intent o
 - [x] Predatory and Hijacked Journals: How to Spot Them Before You Submit | how to identify predatory journals | journal-publication-support — predatory-hijacked-journals-how-to-spot (2026-12-26)
 - [x] How to Find a Research Gap: Practical Methods for PhD Scholars | how to find research gap | topic-selection-research-gap — how-to-find-research-gap (2026-12-27)
 - [x] How to Write a PhD Synopsis: Structure, Format and Common Mistakes | PhD synopsis format | synopsis-research-proposal-assistance — how-to-write-phd-synopsis (2026-12-28)
+- [x] Q1, Q2, Q3 and Q4 Journals Explained (and How to Check a Quartile) | Q1 Q2 journal meaning | journal-publication-support — q1-q2-q3-q4-journal-quartiles-explained (2026-12-29)
 
 ## Queue
-- [ ] Q1, Q2, Q3 and Q4 Journals Explained (and How to Check a Quartile) | Q1 Q2 journal meaning | journal-publication-support
 - [ ] How to Write a Literature Review for Your Thesis, Step by Step | literature review for thesis | literature-review-support
 - [ ] How to Respond to Reviewer Comments (With a Response Letter Template) | how to respond to reviewer comments | reviewer-response-revision-support
 - [ ] How to Choose the Right Statistical Test for Your Thesis | which statistical test to use | statistical-data-analysis
